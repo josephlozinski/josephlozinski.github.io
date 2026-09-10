@@ -125,6 +125,11 @@
     min-width: 0;
 }
 
+.portfolio-card--tiktok-shared {
+    flex: 1 1 45%;
+    min-width: 320px;
+}
+
 .card-media {
     overflow: hidden;
 }
@@ -213,12 +218,41 @@
     border: 2px solid var(--win95-border-darker);
     display: block;
 }
+.carousel-wrap iframe {
+    width: 20em;
+    height: 45em;
+    aspect-ratio: auto;
+    max-height: none;
+    border: 2px solid var(--win95-border-darker);
+    display: block;
+}
 
 /* Caption directly under TikTok */
 .carousel-wrap .caption {
     width: 100%;
     text-align: center;
     margin: 12px 0;
+}
+
+.caption2 {
+    width: 100%;
+    text-align: center;
+    margin: 12px 0;
+}
+
+.portfolio-card--tiktok-shared .carousel-wrap {
+    width: 15em;
+    height: 33.75em;
+}
+
+.portfolio-card--tiktok-shared .carousel-wrap iframe {
+    width: 15em;
+    height: 33.75em;
+}
+
+.portfolio-card--tiktok-shared {
+    flex: 1 1 40%;
+    min-width: 280px;
 }
 
 /* Controls directly under caption */
